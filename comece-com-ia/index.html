@@ -249,9 +249,9 @@ footer b{color:var(--gold2)}
    Se nenhuma URL estiver preenchida, a página funciona em modo de teste (não envia nada).
 */
 const CONFIG = {
-  brevoFormUrl: "",
+  brevoFormUrl: "https://4f0550f2.sibforms.com/serve/MUIFAIgYivlT6SsRMgdEukI9C3LTUuHWAY-Lypj3KFn3t0bWkOueGS-ALN1Z5QfBUzfIU88yST2bIvHL7OMKr1Qy5RQlXyjGOKQjasvz6YW9eETmoGpFH2Ygr6wH4GIKuLHObtJ20SHA9QL-GTTBwVYCtY7IvlU4IwvqSfZT3TNKRI6ZNNUxm-m0vGNYG2HH6t2lkbwYQBk5ZdNdIw==",
   webhookUrl: "",
-  campoNome: "FIRSTNAME", // nome do atributo de nome no Brevo (confira no código do seu formulário: pode ser FIRSTNAME, NOME ou PRENOM)
+  campoNome: "NOME", // nome do atributo de nome no Brevo (confira no código do seu formulário: pode ser FIRSTNAME, NOME ou PRENOM)
   pdfUrl: "guia-comece-com-ia-em-7-dias.pdf", // deixe "" para não mostrar o botão de baixar (o PDF só chega por e-mail)
   lista: "Comece com IA em 7 dias"
 };
@@ -290,8 +290,8 @@ $("lead").addEventListener("submit", async e => {
   try {
     if (CONFIG.brevoFormUrl) {
       const fd = new FormData();
-      fd.append(CONFIG.campoNome, nome); fd.append("EMAIL", email); fd.append("OPT_IN", "1");
-      fd.append("email_address_check", ""); fd.append("locale", "pt");
+      fd.append(CONFIG.campoNome, nome); fd.append("EMAIL", email);
+      fd.append("email_address_check", ""); fd.append("locale", "pt"); fd.append("html_type", "simple");
       await fetch(CONFIG.brevoFormUrl, { method: "POST", body: fd, mode: "no-cors" });
     } else if (CONFIG.webhookUrl) {
       const r = await fetch(CONFIG.webhookUrl, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
