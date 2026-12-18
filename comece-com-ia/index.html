@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia grátis: Comece com IA em 7 dias · Sede por Riqueza</title>
+<meta name="description" content="Receba grátis no seu e-mail o guia Comece com IA em 7 dias: crie um personagem com IA, publique seus primeiros vídeos e faça sua primeira oferta em 30 minutos por dia.">
+<meta property="og:title" content="Guia grátis: Comece com IA em 7 dias">
+<meta property="og:description" content="Um plano prático de 30 minutos por dia, com prompts prontos, modelos de legenda e painel de métricas.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0c2e22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c2e22'/%3E%3Cpath d='M32 10C34 24 40 30 54 32C40 34 34 40 32 54C30 40 24 34 10 32C24 30 30 24 32 10Z' fill='%23f4d27e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g0:#06201a;--g1:#0c2e22;--g2:#14513a;--g3:#1f7a4f;--leaf:#43b06a;--mint:#e6f3ea;--gold:#d9ac4b;--gold2:#f4d27e;--gold3:#9a7020;--cream:#fbf6e8;--coral:#d65a40;--ink:#1d2a24;--mu:#5d6f66;--ln:#e3e8e4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif",Georgia,serif;font-weight:800;margin:0;line-height:1.08;color:var(--g1)}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{text-wrap:balance}
+.nw{white-space:nowrap}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.eyebrow{font:800 12px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold3)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* topo + hero */
+.hero{background:radial-gradient(90% 80% at 75% 40%,#1a6646 0%,#0c2e22 50%,#06201a 100%);color:#fff;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{font:800 12px Inter;letter-spacing:.4em;color:var(--gold2)}
+.top a{font:600 14px Inter;color:#cfe2d6;text-decoration:none}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding:24px 0 72px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#ffffff12;border:1px solid #d9ac4b66;color:var(--gold2);border-radius:99px;padding:6px 14px;font:700 13px Inter}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px #43b06a33}
+.hero h1{color:#fff;font-size:clamp(40px,5.6vw,64px);margin:18px 0 16px;letter-spacing:-.01em}
+.hero h1 span{color:var(--gold2)}
+.hero .sub{font-size:18px;color:#d3e5da;max-width:34em;margin:0 0 22px}
+.ticks{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:9px}
+.ticks li{display:flex;gap:11px;align-items:flex-start;color:#e6f0ea}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' stroke='%230c2e22' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.ticks b{color:#fff}
+
+/* formulário */
+.form{background:var(--cream);color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 60px -20px #000a;max-width:520px}
+.form h2{font-size:22px;margin-bottom:4px}
+.form p.hint{margin:0 0 16px;color:var(--mu);font-size:14px}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font:700 13px Inter;color:var(--g1);margin-bottom:5px}
+.field input{width:100%;font:16px Inter;padding:13px 14px;min-height:50px;border:1.5px solid #e0d6b8;border-radius:12px;background:#fff;color:var(--ink);outline:none}
+.field input:focus{border-color:var(--g3);box-shadow:0 0 0 4px #1f7a4f22}
+.field input[aria-invalid=true]{border-color:var(--coral)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#4a5a52;margin:4px 0 16px;line-height:1.45;cursor:pointer}
+.consent input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--g3)}
+.btn{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;border:0;border-radius:14px;min-height:56px;padding:14px 18px;font:800 17px Inter;color:var(--g1);background:linear-gradient(180deg,#f6da8e,#d9ac4b);box-shadow:0 10px 24px -10px #d9ac4bcc,inset 0 -2px 0 #0002;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,.field input:focus-visible,.consent input:focus-visible{outline:3px solid var(--g3);outline-offset:2px}
+.btn[disabled]{opacity:.7;cursor:wait}
+.err{color:var(--coral);font:600 13px Inter;min-height:18px;margin:8px 0 0}
+.safe{display:flex;gap:8px;align-items:center;justify-content:center;font-size:12.5px;color:var(--mu);margin:10px 0 0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ok{display:none;text-align:center;padding:8px 4px}
+.ok .ic{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;background:var(--leaf);display:grid;place-items:center}
+.ok h2{font-size:24px;margin-bottom:8px}
+.ok p{color:#3d4d45;margin:0 0 16px}
+.ok .btn{text-decoration:none}
+.ok small{display:block;color:var(--mu);margin-top:12px;font-size:13px}
+.form.done form{display:none}.form.done .ok{display:block}
+
+/* mockup do PDF */
+.mock{position:relative;justify-self:center;width:min(100%,440px);aspect-ratio:909/1287;perspective:1400px}
+.mock .page{position:absolute;inset:0;border-radius:10px;box-shadow:0 30px 60px -18px #000c}
+.mock .p3{transform:translate(9%,6%) rotate(7deg);background:#fff url(assets/pag-06.webp) center/cover;opacity:.9}
+.mock .p2{transform:translate(4.5%,3%) rotate(3.5deg);background:#fff url(assets/pag-05.webp) center/cover}
+.mock .p1{overflow:hidden;transform:rotate(-2deg)}
+.mock .p1 img{width:100%;height:100%;object-fit:cover}
+.mock .tag{position:absolute;left:-18px;bottom:12%;background:var(--coral);color:#fff;font:800 14px Inter;padding:10px 16px;border-radius:12px;transform:rotate(-6deg);box-shadow:0 12px 24px -10px #000a}
+.glow{position:absolute;width:520px;height:520px;right:-120px;top:40px;background:radial-gradient(circle,#f4d27e33,transparent 65%);pointer-events:none}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="top"><span class="brand">SEDE POR RIQUEZA</span><a href="https://www.instagram.com/sedeporriqueza/" target="_blank" rel="noopener">@sedeporriqueza</a></div>
+    <div class="hero-grid">
+      <div>
+        <span class="badge"><i></i>Guia gratuito em PDF · 13 páginas</span>
+        <h1>Comece com IA em <span>7 dias</span></h1>
+        <p class="sub">O plano prático para criar um personagem com inteligência artificial, publicar seus primeiros vídeos e fazer sua primeira oferta. <b style="color:#fff">30 minutos por dia</b>, sem promessa milagrosa.</p>
+        <ul class="ticks">
+          <li><span><b>Uma tarefa por dia</b>, do tema ao primeiro link de afiliado</span></li>
+          <li><span><b>6 prompts prontos</b> para copiar e colar na IA</span></li>
+          <li><span><b>Modelos de legenda</b>, respostas e painel de métricas</span></li>
+        </ul>
+        <div class="form" id="cadastro">
+          <form id="lead" novalidate>
+            <h2>Receba o guia no seu <span class="nw">e-mail</span></h2>
+            <p class="hint">Preencha e o PDF chega em instantes.</p>
+            <label class="field"><span>Seu primeiro nome</span><input id="nome" name="nome" type="text" autocomplete="given-name" placeholder="Como você quer ser chamado" required></label>
+            <label class="field"><span>Seu melhor e-mail</span><input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com" required></label>
+            <label class="hp" aria-hidden="true">Não preencha<input id="site" name="site" type="text" tabindex="-1" autocomplete="off"></label>
+            <label class="consent"><input id="aceite" type="checkbox" required> <span>Quero receber o guia e conteúdos da Sede por Riqueza por e-mail. Posso sair da lista quando quiser.</span></label>
+            <button class="btn" id="enviar" type="submit">Quero o guia grátis <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <p class="err" id="erro" role="alert"></p>
+            <p class="safe"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v11H5z" stroke="#5d6f66" stroke-width="2.2" fill="none"/></svg>Sem spam. Seus dados não são compartilhados.</p>
+          </form>
+          <div class="ok" aria-live="polite">
+            <div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h2 id="okTitulo">Pronto! O guia está a caminho</h2>
+            <p>Confira sua caixa de entrada nos próximos minutos. Se não aparecer, olhe também em <b>Promoções</b> ou <b>Spam</b>.</p>
+            <a class="btn" id="baixar" href="guia-comece-com-ia-em-7-dias.pdf" download>Baixar o PDF agora</a>
+            <small>Enquanto isso, siga <a href="https://www.instagram.com/sedeporriqueza/" target="_blank" rel="noopener"><b>@sedeporriqueza</b></a> para os próximos materiais.</small>
+          </div>
+        </div>
+      </div>
+      <div class="mock" aria-label="Prévia do guia em PDF">
+        <div class="page p3"></div><div class="page p2"></div>
+        <div class="page p1"><img src="assets/capa-01.webp" alt="Capa do guia Comece com IA em 7 dias" width="909" height="1287"></div>
+        <span class="tag">100% gratuito</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+section{padding:80px 0}
+.center{text-align:center;max-width:720px;margin:0 auto 40px}
+.center h2{font-size:clamp(30px,4vw,44px);margin:10px 0 12px}
+.center h2 span{color:var(--gold3)}
+.center p{color:var(--mu);font-size:17px;margin:0}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
+.day{border-radius:18px;overflow:hidden;background:var(--g1);color:#fff;display:flex;flex-direction:column}
+.day .art{background:radial-gradient(90% 100% at 60% 40%,#1a6646,#0c2e22 70%);aspect-ratio:16/10;display:grid;place-items:center}
+.day .art img{width:100%;height:100%;object-fit:contain}
+.day .txt{padding:16px 18px 20px}
+.day small{font:800 11px Inter;letter-spacing:.16em;color:var(--gold2)}
+.day h3{color:#fff;font-size:19px;margin:6px 0 6px}
+.day p{margin:0;color:#c9dccf;font-size:14.5px;line-height:1.5}
+.day.last{background:linear-gradient(160deg,#f6da8e,#d9ac4b);color:var(--g1);justify-content:center;padding:26px}
+.day.last h3{color:var(--g1);font-size:24px}
+.day.last p{color:#3d3410;margin-bottom:18px}
+.day.last .btn{background:var(--g1);color:var(--gold2);box-shadow:none;text-decoration:none}
+</style>
+<section id="dentro">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">O que tem dentro</span><h2>Uma tarefa por dia, <span>do zero à primeira oferta</span></h2><p>Cada dia traz o passo a passo, um prompt pronto, um exemplo preenchido e o erro que mais derruba quem está começando.</p></div>
+    <div class="days" id="dias"></div>
+  </div>
+</section>
+
+<style>
+.inside{background:var(--cream)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.pages{position:relative;height:460px}
+.pages img{position:absolute;width:56%;border-radius:10px;box-shadow:0 24px 50px -18px #0006;border:1px solid #0001}
+.pages img:nth-child(1){left:0;top:30px;transform:rotate(-5deg)}
+.pages img:nth-child(2){left:22%;top:0;z-index:2}
+.pages img:nth-child(3){left:44%;top:40px;transform:rotate(5deg)}
+.feat h2{font-size:clamp(28px,3.6vw,40px);margin:10px 0 22px}
+.feat h2 span{color:var(--gold3)}
+.feats{display:grid;gap:14px}
+.feats div{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start;background:#fff;border:1px solid #ecdfba;border-radius:16px;padding:16px}
+.feats .n{width:48px;height:48px;border-radius:12px;background:var(--g1);color:var(--gold2);display:grid;place-items:center;font:800 20px "Noto Serif",serif}
+.feats b{display:block;color:var(--g1);font-size:16.5px}
+.feats span{color:var(--mu);font-size:15px}
+@media(max-width:860px){.hero-grid,.split{grid-template-columns:minmax(0,1fr)}.mock{width:min(58%,250px);order:-1;margin:0 auto 4px}.mock .tag{font-size:12px;padding:7px 11px;left:-12px}.hero-grid{gap:34px;padding-top:8px}.pages{height:min(110vw,440px)}}
+</style>
+<section class="inside">
+  <div class="wrap split">
+    <div class="pages" aria-hidden="true">
+      <img src="assets/pag-05.webp" alt="" loading="lazy" width="662" height="936">
+      <img src="assets/pag-06.webp" alt="" loading="lazy" width="662" height="936">
+      <img src="assets/pag-12.webp" alt="" loading="lazy" width="662" height="936">
+    </div>
+    <div class="feat">
+      <span class="eyebrow">Feito para aplicar</span>
+      <h2>Menos teoria, <span>mais coisa publicada</span></h2>
+      <div class="feats">
+        <div><span class="n">6</span><p style="margin:0"><b>Prompts prontos</b><span>Para escolher o tema, criar o personagem, gerar a cena, escrever legendas e planejar o próximo vídeo.</span></p></div>
+        <div><span class="n">3</span><p style="margin:0"><b>Números que importam</b><span>Um painel simples para saber, sem achismo, o que manter e o que trocar no próximo post.</span></p></div>
+        <div><span class="n">0</span><p style="margin:0"><b>Reais de investimento</b><span>Tudo com celular e ferramentas no plano gratuito. Quando pagar fizer sentido, o guia avisa.</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{max-width:780px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--ln);padding:6px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;font:700 17px Inter;color:var(--g1);min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;background:var(--mint);color:var(--g2);display:grid;place-items:center;font:700 20px/1 Inter}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 16px;color:#46564e}
+</style>
+<section>
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Dúvidas</span><h2>Perguntas <span>frequentes</span></h2></div>
+    <div class="faq">
+      <details><summary>É grátis mesmo?</summary><p>Sim. Você recebe o PDF completo sem pagar nada. Em troca, entra na lista de e-mails da Sede por Riqueza para receber conteúdo prático e avisos de lançamento.</p></details>
+      <details><summary>Preciso pagar alguma ferramenta de IA?</summary><p>Não. O guia foi pensado para o celular e para os planos gratuitos das ferramentas de texto, imagem e vídeo. Ele também diz quando faz sentido considerar um plano pago.</p></details>
+      <details><summary>Preciso aparecer nos vídeos?</summary><p>Não. O método usa um personagem criado com IA — um mascote, um bicho ou um objeto. Se preferir aparecer, também funciona: é só manter um estilo fixo.</p></details>
+      <details><summary>O guia promete renda?</summary><p>Não. Ele ensina um método de criação de conteúdo e de primeira oferta. Resultados variam conforme dedicação, tema e constância de cada pessoa.</p></details>
+      <details><summary>Vou receber spam?</summary><p>Não. Você recebe o guia, conteúdo prático e avisos de lançamento. Todo e-mail tem um link para sair da lista na hora, e seus dados não são vendidos nem compartilhados.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.final{background:radial-gradient(80% 120% at 50% 0%,#1a6646,#0c2e22 55%,#06201a);color:#fff;text-align:center}
+.final h2{color:#fff;font-size:clamp(30px,4.4vw,48px);margin:10px 0 14px}
+.final h2 span{color:var(--gold2)}
+.final p{color:#cfe2d6;max-width:560px;margin:0 auto 26px;font-size:17px}
+.final .btn{display:inline-flex;width:auto;padding:16px 34px;text-decoration:none}
+footer{background:var(--g0);color:#8fab9b;font-size:13px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer p{margin:0;max-width:640px}
+footer b{color:var(--gold2)}
+</style>
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--gold2)">Comece hoje</span>
+    <h2>Daqui a 7 dias, seu primeiro vídeo <span>já está no ar</span></h2>
+    <p>Baixe o guia agora e faça a tarefa do Dia 1 em 30 minutos.</p>
+    <a class="btn" href="#cadastro" id="subir">Quero o guia grátis</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <p>Este guia tem caráter educacional e não promete renda, lucro ou qualquer resultado financeiro. Seus dados são usados só para enviar o guia e os e-mails da Sede por Riqueza, e você pode pedir a remoção quando quiser.</p>
+    <span><b>@sedeporriqueza</b> · Renda extra com IA, mostrada na prática</span>
+  </div>
+</footer>
+
+<script>
+/* ================== CONFIGURAÇÃO ==================
+   Preencha UMA das opções de envio:
+   1) brevoFormUrl: a URL "action" do formulário que você cria no Brevo
+      (Contatos > Formulários > Incorporar > copie o https://....sibforms.com/serve/...)
+   2) webhookUrl: um webhook do Make, n8n ou Google Apps Script (recebe JSON)
+   pdfUrl: o arquivo ou link do PDF, mostrado como "Baixar agora" depois do cadastro.
+   Se nenhuma URL estiver preenchida, a página funciona em modo de teste (não envia nada).
+*/
+const CONFIG = {
+  brevoFormUrl: "",
+  webhookUrl: "",
+  campoNome: "FIRSTNAME", // nome do atributo de nome no Brevo (confira no código do seu formulário: pode ser FIRSTNAME, NOME ou PRENOM)
+  pdfUrl: "guia-comece-com-ia-em-7-dias.pdf", // deixe "" para não mostrar o botão de baixar (o PDF só chega por e-mail)
+  lista: "Comece com IA em 7 dias"
+};
+
+{
+const dias = [
+  ["Dia 1","Escolha o tema","Um assunto que você já conhece, testado e escrito em uma frase."],
+  ["Dia 2","Crie o personagem","Ficha, prompt base e 3 imagens para gerar o personagem sempre igual."],
+  ["Dia 3","Gere o primeiro vídeo","O roteiro de 3 tempos e o prompt da cena, de 8 a 30 segundos."],
+  ["Dia 4","Publique com chamada","Legenda em 3 linhas, modelos prontos e uma chamada para ação."],
+  ["Dia 5","Responda e meça","Respostas modelo e os 3 números que dizem se o vídeo funcionou."],
+  ["Dia 6","Repita o que funcionou","Mantenha a fórmula, troque a situação: nasce uma série."],
+  ["Dia 7","Faça a primeira oferta","Produto certo, link de afiliado e divulgação feita do jeito certo."]
+];
+document.getElementById("dias").innerHTML = dias.map((d,i)=>`<article class="day"><div class="art"><img src="assets/dia${i+1}.webp" alt="" loading="lazy" width="960" height="600"></div><div class="txt"><small>${d[0]}</small><h3>${d[1]}</h3><p>${d[2]}</p></div></article>`).join("")
+  + `<article class="day last"><h3>O plano inteiro, grátis</h3><p>Receba o PDF de 13 páginas no seu e-mail.</p><a class="btn" href="#cadastro">Quero o guia</a></article>`;
+
+const $ = id => document.getElementById(id);
+const okMail = e => /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]{2,}$/.test(e);
+const params = new URLSearchParams(location.search);
+const origem = params.get("utm_source") || params.get("ref") || (document.referrer ? new URL(document.referrer).hostname : "direto");
+if (CONFIG.pdfUrl) $("baixar").href = CONFIG.pdfUrl; else $("baixar").remove();
+
+function focusForm(e){ e.preventDefault(); $("cadastro").scrollIntoView({behavior:"smooth",block:"center"}); setTimeout(()=>$("nome").focus({preventScroll:true}),500); }
+document.querySelectorAll('a[href="#cadastro"]').forEach(a=>a.addEventListener("click",focusForm));
+
+$("lead").addEventListener("submit", async e => {
+  e.preventDefault();
+  const nome = $("nome").value.trim(), email = $("email").value.trim().toLowerCase();
+  $("nome").setAttribute("aria-invalid", !nome); $("email").setAttribute("aria-invalid", !okMail(email));
+  if (!nome) return erro("Digite seu primeiro nome.", "nome");
+  if (!okMail(email)) return erro("Confira o seu e-mail.", "email");
+  if (!$("aceite").checked) return erro("Marque a caixa de aceite para receber o guia.", "aceite");
+  if ($("site").value) return sucesso(nome); // robô: finge sucesso e não envia
+  const b = $("enviar"); b.disabled = true; b.firstChild.textContent = "Enviando… ";
+  try {
+    if (CONFIG.brevoFormUrl) {
+      const fd = new FormData();
+      fd.append(CONFIG.campoNome, nome); fd.append("EMAIL", email); fd.append("OPT_IN", "1");
+      fd.append("email_address_check", ""); fd.append("locale", "pt");
+      await fetch(CONFIG.brevoFormUrl, { method: "POST", body: fd, mode: "no-cors" });
+    } else if (CONFIG.webhookUrl) {
+      const r = await fetch(CONFIG.webhookUrl, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ nome, email, lista: CONFIG.lista, origem, consentimento: true, data: new Date().toISOString() }) });
+      if (!r.ok && r.type !== "opaque") throw new Error(r.status);
+    } else {
+      console.warn("Modo de teste: configure brevoFormUrl ou webhookUrl no CONFIG para enviar de verdade.");
+    }
+    sucesso(nome);
+  } catch (err) {
+    b.disabled = false; b.firstChild.textContent = "Quero o guia grátis ";
+    erro("Não conseguimos enviar agora. Confira sua conexão e tente de novo.");
+  }
+});
+function erro(msg, campo){ $("erro").textContent = msg; if (campo) $(campo).focus(); }
+function sucesso(nome){
+  $("okTitulo").textContent = `Pronto, ${nome.split(" ")[0]}! O guia está a caminho`;
+  $("cadastro").classList.add("done");
+  $("cadastro").scrollIntoView({behavior:"smooth",block:"center"});
+}
+}
+</script>
+</body>
+</html>
